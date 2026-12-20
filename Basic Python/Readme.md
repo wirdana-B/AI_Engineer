@@ -1,65 +1,70 @@
 # Python Task Manager
 
-A simple command-line Task Manager application built with Python. This project allows users to manage their daily tasks through a terminal interface, including adding, viewing, completing, and deleting tasks.
+A simple command-line Task Manager application developed using Python. This project allows users to manage their daily tasks through a terminal interface.
 
-The application uses Python dictionaries to store task data and file handling to save tasks permanently in a text file.
+Users can add, view, complete, and delete tasks. The application also implements file handling to store task information so that data remains available when the program is restarted.
 
 ## Features
 
-- **Add Task** – Add a new task with a unique ID and title.
-- **View Tasks** – Display all available tasks along with their current status.
-- **Mark Task as Complete** – Update a task's status from `incomplete` to `complete`.
-- **Delete Task** – Remove a task from the task list using its ID.
-- **Data Persistence** – Automatically save tasks to a text file (`tasks.txt`) when exiting the application.
-- **Load Saved Tasks** – Load previously saved tasks when the application starts.
+- **Add Task** – Create a new task with a unique ID.
+- **View Tasks** – Display all tasks and their current status.
+- **Mark Task as Complete** – Change a task's status from `incomplete` to `complete`.
+- **Delete Task** – Remove a task using its ID.
+- **Save Tasks** – Store task information in a text file (`tasks.txt`).
+- **Load Tasks** – Automatically load previously saved tasks when the application starts.
 
-## Technologies Used
+## Technologies & Concepts
 
 - Python 3
 - OS Module
-- File Handling (`open()`, `read()`, `write()`)
+- File Handling
 - Dictionary Data Structure
-- Loops and Conditional Statements
 - Functions
+- Loops and Conditional Statements
+- CRUD Operations
 
 ## Project Structure
 
 ```text
-Python-Task-Manager/
+Basic Python/
 │
-├── main.py
-├── tasks.txt
-└── README.md
+├── Readme.md
+├── Task_manager.py
+└── tasks.txt
 ```
 
-**File descriptions:**
-- `main.py` – Contains the main application and task management functions.
-- `tasks.txt` – Stores task data for future use.
-- `README.md` – Project documentation.
+### File Description
+
+| File              | Description                                                   |
+| ----------------- | ------------------------------------------------------------- |
+| `Task_manager.py` | Main Python program containing task management functionality. |
+| `tasks.txt`       | Stores task data, including task ID, title, and status.       |
+| `Readme.md`       | Project documentation.                                        |
 
 ## How to Run
 
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Python-Task-Manager.git
+git clone https://github.com/wirdana-B/AI_Engineer.git
 ```
 
-### 2. Navigate to the Project Directory
+### 2. Navigate to the Project Folder
 
 ```bash
-cd Python-Task-Manager
+cd AI_Engineer
+cd "Basic Python"
 ```
 
-### 3. Run the Application
+### 3. Run the Python Program
 
 ```bash
-python main.py
+python Task_manager.py
 ```
 
 ## Application Menu
 
-When you run the program, the following menu will appear:
+The application provides the following command-line menu:
 
 ```text
 Task Manager Menu
@@ -75,11 +80,12 @@ Enter your choice:
 
 ## Example Usage
 
-### 1. Add a Task
+### 1. Add Task
 
 ```text
 Enter your choice: 1
 Enter task title: Learn Python
+
 Task 'Learn Python' added.
 ```
 
@@ -101,7 +107,7 @@ Enter task id to mark as complete: 1
 Task 'Learn Python' marked as complete
 ```
 
-### 4. Delete a Task
+### 4. Delete Task
 
 ```text
 Enter your choice: 4
@@ -112,40 +118,45 @@ Task deleted successfully.
 
 ## Data Storage
 
-Task information is stored in `tasks.txt` using the following format:
+Task information is stored in `tasks.txt` using a simple text-based format.
+
+Example:
 
 ```text
 1 | Learn Python | complete
 2 | Build a Python Project | incomplete
 ```
 
-The application uses Python file handling to read and write task information, allowing users to access their saved tasks even after restarting the program.
+The program uses Python file handling to:
+
+- Read existing task data when the application starts.
+- Write updated task data when the user exits the application.
 
 ## Learning Objectives
 
-Through this project, I practiced and improved my understanding of:
+This project was developed to practice fundamental Python programming concepts, including:
 
-- Creating and organizing Python functions.
-- Working with dictionaries and key-value pairs.
-- Implementing CRUD operations (Create, Read, Update, Delete).
-- Reading and writing data using text files.
-- Handling user input through a command-line interface.
-- Using the OS module to check file existence.
-- Building a simple application with persistent data storage.
+1. Understanding functions and modular programming.
+2. Managing data using Python dictionaries.
+3. Implementing CRUD (Create, Read, Update, Delete) operations.
+4. Reading and writing data using text files.
+5. Working with loops and conditional statements.
+6. Using the OS module to check file existence.
+7. Building a simple command-line application.
 
 ## Future Improvements
 
 - Add task editing functionality.
-- Add input validation and error handling.
-- Implement task priorities (Low, Medium, High).
+- Implement input validation and error handling.
+- Add task priorities (Low, Medium, High).
 - Add task deadlines.
-- Improve the user interface.
 - Implement JSON or SQLite for data storage.
+- Develop a graphical user interface (GUI).
 
 ---
 
 **Author:** Wirdana
 
-**Language:** Python
+**Programming Language:** Python
 
-**Project Type:** Beginner Python Project
+**Project Category:** Basic Python / Python Fundamentals
