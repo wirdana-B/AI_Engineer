@@ -1,0 +1,5 @@
+1 | learn Python | incomplete
+2 | leanpt | complete
+3 | Learn AI | incomplete
+4 | Learn OOP | incomplete
+5 | Learn Python | incomplete
